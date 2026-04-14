@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.9)),
+                        url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #2f4f2f;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            color: #0b6b3a;
+            font-size: 48px;
+        }
+
+        h2 {
+            color: #0b6b3a;
+        }
+
+        .cover {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://parentalk.id/wp-content/uploads/2023/09/shutterstock_1293334711-1.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.95);
+            padding: 30px;
+            margin: 20px auto;
+            border-radius: 15px;
+            max-width: 900px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: #c9a227;
+            margin: 15px auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #0b6b3a;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #094d2a;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .time-box {
+            background: #0b6b3a;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            width: 80px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .music-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0b6b3a;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        #main-content {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Musik -->
+<audio id="bgMusic" loop>
+    <source src="Bahagia.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Halaman Pembuka -->
+<section class="cover" id="cover">
+    <div>
+        <h1>Undangan Pernikahan</h1>
+        <p style="font-size:22px;">
+            وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
+            لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً 
+        </p>
+
+        <p style="font-size:22px ;">"Di antara tanda-tanda (kebesaran)-Nya ialah Dia 
+            menciptakan pasangan-pasangan untukmu dari jenismu 
+            sendiri agar kamu cenderung dan merasa tenteram kepadanya. 
+            Dia menjadikan di antaramu rasa kasih dan sayang. 
+            Sesungguhnya pada yang demikian itu benar-benar terdapat 
+            tanda-tanda (kebesaran Allah) bagi kaum yang berpikir"
+        </p>   
+        <p>Kepada Yth.</p>
+<h2 id="guest-name" style="color: #ffd700; margin-bottom: 20px;">
+    Bapak/Ibu/Saudara/i
+</h2>
+        
+        <p><em>(QS. Ar-Rum: 21)</em></p>
+        <button class="btn" onclick="openInvitation()">Buka Undangan</button>
+    </div>
+</section>
+
+<!-- Halaman Utama -->
+<section id="main-content">
+
+    <div class="card">
+        <h1>بسم الله الرحمن الرحيم</h1>
+        <div class="divider"></div>
+        <p>Dengan memohon ridho dan rahmat ALLAH SWT. Kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan Putra dan Putri Kami :</p>
+
+        <h2>💙 Nama Mempelai Pria</h2>
+        <p>Putra dari Bapak [Nama Ayah] & Ibu [Nama Ibu]</p>
+
+        <h2>💖 Nama Mempelai Wanita</h2>
+        <p>Putri dari Bapak [Nama Ayah] & Ibu [Nama Ibu]</p>
+    </div>
+
+    <!-- Countdown -->
+    <div class="card">
+        <h2>Menuju Hari Bahagia</h2>
+        <div class="divider"></div>
+        <div class="countdown">
+            <div class="time-box"><h3 id="days">0</h3><p>Hari</p></div>
+            <div class="time-box"><h3 id="hours">0</h3><p>Jam</p></div>
+            <div class="time-box"><h3 id="minutes">0</h3><p>Menit</p></div>
+            <div class="time-box"><h3 id="seconds">0</h3><p>Detik</p></div>
+        </div>
+    </div>
+
+    <!-- Detail Acara -->
+    <div class="card">
+        <h2>Detail Acara</h2>
+        <div class="divider"></div>
+        <p><strong>selasa, 20 Juli 2026</strong></p>
+        <p>Pukul: 09.00 WIB</p>
+        <p>Alamat Lengkap Acara</p>
+        <a href="https://maps.google.com" class="btn" target="_blank">Lihat Lokasi</a>
+    </div>
+
+    <!-- Galeri -->
+    <div class="card">
+        <h2>Galeri Foto</h2>
+        <div class="divider"></div>
+        <div class="gallery">
+            <img src="https://picsum.photos/400/300?random=1">
+            <img src="https://picsum.photos/400/300?random=2">
+            <img src="https://picsum.photos/400/300?random=3">
+            <img src="https://picsum.photos/400/300?random=4">
+        </div>
+    </div>
+
+    <!-- RSVP WhatsApp -->
+    <div class="card">
+        <h2>RSVP WhatsApp</h2>
+        <div class="divider"></div>
+        <p>Konfirmasi kehadiran melalui WhatsApp:</p>
+        <a href="https://wa.me/6282320852255" class="btn" target="_blank">
+            Konfirmasi Kehadiran
+        </a>
+    </div>
+
+    <!-- Buku Tamu Digital -->
+    <div class="card">
+        <h2>Buku Tamu Digital</h2>
+        <div class="divider"></div>
+        <form>
+            <input type="text" placeholder="Nama Anda" required><br>
+            <textarea rows="4" placeholder="Ucapan dan Doa"></textarea><br>
+            <button type="submit" class="btn">Kirim</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <p>Hatur Nuhun kana doa sareng kahadiran anjeun.</p>
+        <p><em>Wassalamu’alaikum Warahmatullahi Wabarakatuh</em></p>
+    </div>
+
+</section>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<script>
+    const music = document.getElementById("bgMusic");
+
+    function openInvitation() {
+        document.getElementById("cover").style.display = "none";
+        document.getElementById("main-content").style.display = "block";
+        music.play();
+    }
+
+    function toggleMusic() {
+        if (music.paused) {
+            music.play();
+        } else {
+            music.pause();
+        }
+    }
+
+    // Countdown
+    const weddingDate = new Date("2026-07-20T09:00:00+07:00").getTime();
+
+    setInterval(function () {
+        const now = new Date().getTime();
+        const distance = weddingDate - now;
+
+        document.getElementById("days").innerHTML =
+            Math.floor(distance / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").innerHTML =
+            Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        document.getElementById("minutes").innerHTML =
+            Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        document.getElementById("seconds").innerHTML =
+            Math.floor((distance % (1000 * 60)) / 1000);
+    }, 1000);
+</script>
+<script>
+    // Mengambil nama tamu dari URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const guest = urlParams.get('to');
+
+    if (guest) {
+        document.getElementById("guest-name").textContent =
+            decodeURIComponent(guest.replace(/\+/g, " "));
+    }
+</script>
+
+</body>
+</html>
